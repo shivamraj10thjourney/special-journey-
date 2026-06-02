@@ -1,0 +1,46 @@
+{
+  "name": "Special Journey",
+  "short_name": "Journey",
+  "description": "Apni study journey track karo - Tasks, Challenges, Timer, Goals & more!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0f1a",
+  "theme_color": "#7c3aed",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%23667eea'/><text x='96' y='130' font-size='120' text-anchor='middle'>🚀</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%23667eea'/><text x='256' y='340' font-size='300' text-anchor='middle'>🚀</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Add Task",
+      "short_name": "Task",
+      "url": "./index.html?action=task",
+      "icons": [{"src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%2322c55e'/><text x='48' y='68' font-size='60' text-anchor='middle'>✅</text></svg>", "sizes": "96x96"}]
+    },
+    {
+      "name": "Start Timer",
+      "short_name": "Timer",
+      "url": "./index.html?action=timer",
+      "icons": [{"src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%2306b6d4'/><text x='48' y='68' font-size='60' text-anchor='middle'>⏱️</text></svg>", "sizes": "96x96"}]
+    },
+    {
+      "name": "My Goals",
+      "short_name": "Goals",
+      "url": "./index.html?action=goals",
+      "icons": [{"src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%23f59e0b'/><text x='48' y='68' font-size='60' text-anchor='middle'>🥅</text></svg>", "sizes": "96x96"}]
+    }
+  ]
+}
